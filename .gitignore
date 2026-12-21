@@ -1,0 +1,27 @@
+# IMPECT data (license: never commit raw data). Normally lives in ../impect/,
+# these guard against copies or symlinks inside the repo.
+impect/
+data/
+
+# DuckDB databases
+*.duckdb
+*.duckdb.wal
+
+# Exported tables (event-level derived data must not be committed)
+*.csv
+*.parquet
+# ...except aggregated summary CSVs in results/
+!results/*.csv
+
+# Reference material and local assistant notes
+reference/
+CLAUDE.md
+
+# macOS
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
