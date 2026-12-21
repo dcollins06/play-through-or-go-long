@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from common import (SHORT, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES,
+from common import (DB, SHORT, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES,
                       gk_share_by_team, pct, style, team_table)
 
 
@@ -104,7 +104,7 @@ def figure(st, rho, p, boc_note):
 
 
 def main():
-    con = duckdb.connect(str(IMPECT / "impect.duckdb"), read_only=True)
+    con = duckdb.connect(str(DB), read_only=True)
     st = standings(con)
     df = con.execute("""SELECT squad_name AS team, pressed, method = 'Through' AS through
                         FROM prog WHERE NOT is_transition""").df()

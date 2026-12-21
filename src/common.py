@@ -9,7 +9,8 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 IMPECT = ROOT.parent / "impect"
-DB = IMPECT / "impect.duckdb"
+# Database path: ../impect/impect.duckdb unless IMPECT_DB is set (run.py --db sets it).
+DB = Path(os.environ.get("IMPECT_DB", IMPECT / "impect.duckdb"))
 FIG, RES = ROOT / "figures", ROOT / "results"
 
 Z = 1.96

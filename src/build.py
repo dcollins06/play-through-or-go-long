@@ -1,7 +1,7 @@
-"""Build `prog` and `possessions` in ../impect/impect.duckdb from sql/01_build.sql,
+"""Build `prog` and `possessions` in the IMPECT database from sql/01_build.sql,
 run sanity checks, and print summary counts.
 
-Usage: python src/build.py [--db PATH]   (default ../impect/impect.duckdb)
+Usage: python src/build.py [--db PATH]   (default: $IMPECT_DB, else ../impect/impect.duckdb)
 """
 import argparse
 import os
@@ -20,7 +20,7 @@ def q(con, sql):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--db", default=str(IMPECT / "impect.duckdb"))
+    ap.add_argument("--db", default=os.environ.get("IMPECT_DB", str(IMPECT / "impect.duckdb")))
     db = Path(ap.parse_args().db).resolve()
 
     os.chdir(IMPECT)  # SQL read paths are relative to ../impect

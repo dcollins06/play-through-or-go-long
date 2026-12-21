@@ -19,7 +19,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from common import (ABBREV, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES,
+from common import (DB, ABBREV, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES,
                     ROOT, gk_share_by_team, pct, prop_ci, spearman, style, team_table)
 
 
@@ -152,7 +152,7 @@ def robustness(con, main_t):
 # ---------------------------------------------------------------- main
 def main():
     os.chdir(IMPECT)  # SQL read paths are relative to ../impect
-    con = duckdb.connect(str(IMPECT / "impect.duckdb"), read_only=True)
+    con = duckdb.connect(str(DB), read_only=True)
     FIG.mkdir(exist_ok=True)
     RES.mkdir(exist_ok=True)
 

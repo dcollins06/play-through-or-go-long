@@ -21,7 +21,7 @@ import numpy as np
 import pandas as pd
 from scipy import stats
 
-from common import (SHORT, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES, Z,
+from common import (DB, SHORT, BAY, BOC, FIG, HIGHLIGHT, INK, LEV, MUTED, POINT, RES, Z,
                       gk_share_by_team, pct, prop_ci, style)
 
 OUTCOMES = {"shot_rate": "Shot rate", "mean_xg": "xG per possession"}
@@ -116,7 +116,7 @@ def headline(c):
 
 
 def main():
-    con = duckdb.connect(str(IMPECT / "impect.duckdb"), read_only=True)
+    con = duckdb.connect(str(DB), read_only=True)
     t = team_outcomes(con)
     gk = gk_share_by_team(con)
     con.close()
