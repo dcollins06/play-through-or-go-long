@@ -1,0 +1,7 @@
+stratum,pressed,n,mean_bypassed,share_bypassing_any,mean_net,ci_low,ci_high
+all,False,4946,0.015689,0.01577,0.000977,0.000935,0.001019
+all,True,3597,0.116291,0.105922,0.001549,0.001387,0.001711
+bypassed_0,False,4868,0.0,0.0,0.000924,0.000885,0.000963
+bypassed_0,True,3216,0.0,0.0,0.001137,0.00105,0.001224
+bypassed_1plus,False,78,0.994872,1.0,0.004296,0.003448,0.005143
+bypassed_1plus,True,381,1.0979,1.0,0.005026,0.003738,0.006314
