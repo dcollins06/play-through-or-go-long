@@ -5,7 +5,7 @@ Usage:
   python run.py --db PATH    uses another DuckDB file (e.g. a fresh, empty one)
 
 Steps: build tables (prog, possessions) -> Part 1 (pressure) -> Part 2a (value,
-possessions) -> Part 2b (teams, table). Stops at the first failing step.
+possessions) -> Part 2b (teams, table) -> goalkeepers. Stops at the first failing step.
 """
 import argparse
 import os
@@ -23,6 +23,7 @@ STEPS = [
     ("possessions.py", "Part 2a: possession outcomes"),
     ("teams.py", "Part 2b: team outcomes"),
     ("table.py", "Part 2b: final table"),
+    ("goalkeepers.py", "Extension: goalkeepers and goal kicks"),
 ]
 N_MATCHES = 306
 

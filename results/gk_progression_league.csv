@@ -1,0 +1,4 @@
+context,n,through_share,ci_low_through,ci_high_through
+All,5633,0.19,0.1797,0.2002
+Not pressed,3833,0.2471,0.2334,0.2607
+Pressed,1800,0.0683,0.0567,0.08
