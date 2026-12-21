@@ -1,4 +1,6 @@
 duckdb==1.5.5  # match the duckdb CLI that also opens impect.duckdb
 pandas
+numpy
+scipy
 matplotlib
 adjustText
