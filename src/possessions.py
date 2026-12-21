@@ -12,8 +12,6 @@ Figure:
 Usage: python src/possessions.py   (needs prog and possessions from src/build.py; the
 figure's pass-value panel is computed here with value.pass_value, not read from a file)
 """
-from pathlib import Path
-
 import duckdb
 import matplotlib
 
@@ -22,12 +20,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
+from common import DB, FIG, RES, Z
 from value import pass_value
 
-ROOT = Path(__file__).resolve().parents[1]
-DB = ROOT.parent / "impect" / "impect.duckdb"
-FIG, RES = ROOT / "figures", ROOT / "results"
-Z = 1.96
 KEYS = ["method", "pressed"]
 
 COLORS = {"Through": "#257de0", "Over": "#f47230"}  # categorical slots 1, 2

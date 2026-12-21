@@ -12,18 +12,13 @@ opponent threat; value_net = value_for - value_against.
 
 Usage: python src/value.py   (needs prog from src/build.py)
 """
-from pathlib import Path
-
 import duckdb
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
-IMPECT = ROOT.parent / "impect"
-DB = IMPECT / "impect.duckdb"
+from common import DB, IMPECT, RES, Z
+
 BYPASSED_DEFENDERS = 2  # KPI id, kpi_definitions.json
-RES = ROOT / "results"
-Z = 1.96
 KEYS = ["method", "pressed"]
 
 

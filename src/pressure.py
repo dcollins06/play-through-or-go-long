@@ -10,7 +10,6 @@ Results (aggregated only):
 Usage: python src/pressure.py   (needs prog from src/build.py)
 """
 import os
-from pathlib import Path
 
 import duckdb
 import matplotlib
@@ -20,49 +19,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
-IMPECT = ROOT.parent / "impect"
-FIG, RES = ROOT / "figures", ROOT / "results"
-
-Z = 1.96
-HIGHLIGHT = "#c8102e"   # Leverkusen
-POINT = "#595959"
-INK = "#111111"
-MUTED = "#6b6b6b"
-GRID = "#e6e6e6"
-
-ABBREV = {
-    "Bayer 04 Leverkusen": "LEV", "FC Bayern München": "FCB", "VfB Stuttgart": "VFB",
-    "Borussia Dortmund": "BVB", "RasenBallsport Leipzig": "RBL", "Eintracht Frankfurt": "SGE",
-    "TSG 1899 Hoffenheim": "TSG", "SC Freiburg": "SCF", "FC Augsburg": "FCA",
-    "VfL Wolfsburg": "WOB", "1. FSV Mainz 05": "M05", "Borussia Mönchengladbach": "BMG",
-    "SV Werder Bremen": "SVW", "1. FC Union Berlin": "FCU", "1. FC Heidenheim 1846": "FCH",
-    "VfL Bochum": "BOC", "SV Darmstadt 98": "D98", "1. FC Köln": "KOE",
-}
-LEV, BAY, BOC = "Bayer 04 Leverkusen", "FC Bayern München", "VfL Bochum"
-
-
-def prop_ci(p, n):
-    se = np.sqrt(p * (1 - p) / n)
-    return p - Z * se, p + Z * se
-
-
-def spearman(a, b):
-    """Spearman rho without scipy: Pearson correlation of average ranks."""
-    return float(np.corrcoef(pd.Series(a).rank(), pd.Series(b).rank())[0, 1])
-
-
-def style(ax):
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.spines[["left", "bottom"]].set_color(MUTED)
-    ax.tick_params(colors=MUTED, labelcolor=INK, labelsize=9)
-    ax.grid(color=GRID, linewidth=0.6)
-    ax.set_axisbelow(True)
-
-
-def pct(ax, axis="y"):
-    fmt = matplotlib.ticker.PercentFormatter(1.0, decimals=0)
-    (ax.yaxis if axis == "y" else ax.xaxis).set_major_formatter(fmt)
+from common import (ABBREV, BAY, BOC, FIG, HIGHLIGHT, IMPECT, INK, LEV, MUTED, POINT, RES,
+                    ROOT, gk_share_by_team, pct, prop_ci, spearman, style, team_table)
 
 
 # ---------------------------------------------------------------- data
@@ -82,20 +40,6 @@ def pressure_levels(main):
     out["ci_low"], out["ci_high"] = prop_ci(out.through_share, out.n)
     assert out.n.sum() == len(main)
     return out
-
-
-def team_table(df):
-    g = df.groupby(["team", "pressed"])["through"].agg(["size", "mean"]).unstack("pressed")
-    t = pd.DataFrame({
-        "n_unpressed": g[("size", False)], "through_unpressed": g[("mean", False)],
-        "n_pressed": g[("size", True)], "through_pressed": g[("mean", True)],
-        "through_overall": df.groupby("team")["through"].mean(),
-        "n": df.groupby("team").size(),
-    })
-    t["drop_pts"] = 100 * (t.through_unpressed - t.through_pressed)
-    for side in ("unpressed", "pressed"):
-        t[f"ci_low_{side}"], t[f"ci_high_{side}"] = prop_ci(t[f"through_{side}"], t[f"n_{side}"])
-    return t
 
 
 # ---------------------------------------------------------------- figures
@@ -220,8 +164,7 @@ def main():
     # Bochum footnote, computed
     matches = df.groupby("team").match_id.nunique()
     per_match = t.n / matches
-    gk_share = gk.assign(team=gk.squad_id.map(dict(con.execute(
-        "SELECT DISTINCT squad_id, squad_name FROM prog").fetchall()))).groupby("team").is_gk.mean()
+    gk_share = gk_share_by_team(con)
     others = per_match.drop(BOC)
     boc_note = (f"Bochum: goalkeepers play {gk_share[BOC]:.0%} of its progression passes and are excluded, "
                 f"leaving\n{t.n[BOC]} passes ({per_match[BOC]:.1f} per match vs "
