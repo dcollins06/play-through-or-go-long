@@ -5,7 +5,6 @@
 
 CREATE OR REPLACE TEMP TABLE open_play_passes AS
 SELECT
-    e.id AS event_id,
     e.squadId AS squad_id,
     e.action,
     e.pressure,

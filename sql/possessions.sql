@@ -6,10 +6,7 @@ CREATE OR REPLACE TABLE possessions AS
 SELECT
     e.match_id,
     e.sequenceIndex                                    AS sequence_index,
-    ANY_VALUE(e.currentAttackingSquadId)               AS attacking_squad_id,
     COUNT(DISTINCT e.currentAttackingSquadId)          AS n_attacking_squads,  -- checked = 1
-    COUNT(*)                                           AS n_events,
-    COUNT(*) FILTER (WHERE e.actionType = 'SHOT')      AS n_shots,
     BOOL_OR(e.actionType = 'SHOT')                     AS produced_shot,
     COALESCE(SUM(k.shot_xg) FILTER (WHERE e.actionType = 'SHOT'), 0) AS possession_xg  -- sum of SHOT_XG over its shots
 FROM ev e

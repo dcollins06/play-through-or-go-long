@@ -8,22 +8,13 @@ SELECT
     e.id                                   AS event_id,
     e."index"                              AS event_index,
     e.sequenceIndex                        AS sequence_index,
-    e.periodId                             AS period_id,
     e.squadId                              AS squad_id,
     s.squad_name,
     e.currentAttackingSquadId              AS attacking_squad_id,
-    e.player.id                            AS player_id,
-    e.action,
-    e.phase,
     bw.event_id IS NOT NULL                AS is_first_pass_after_win,
-    e.start.pitchPosition                  AS start_zone,
-    e."end".pitchPosition                  AS end_zone,
-    e.start.adjCoordinates.x               AS start_x,
-    e."end".adjCoordinates.x               AS end_x,
     e.pressure,
     e.pressure > ${PRESSURE_THRESHOLD}     AS pressed,  -- "any pressure on the passer"
     CASE WHEN e.action = 'LOW_PASS' THEN 'Through' ELSE 'Over' END AS method,  -- low = Through; chipped, diagonal, short aerial = Over
-    e.result,
     -- NEUTRAL and NULL results: excluded from completion rates only, kept for value and possessions
     CASE WHEN e.result IN ('SUCCESS', 'FAIL') THEN e.result = 'SUCCESS' END AS completed,
     -- pxT: attacking gain; opponent threat from the pass plus any ball loss (positive = more
