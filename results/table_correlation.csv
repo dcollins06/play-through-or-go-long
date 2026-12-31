@@ -1,3 +1,3 @@
 clubs,x,y,n_teams,spearman_rho,p_value
-all,final_position,through_pressed,18,-0.6966,0.0013
-without_leverkusen_bayern,final_position,through_pressed,16,-0.5706,0.021
+all,final_position,through_pressed,18,-0.742,0.0004
+without_leverkusen_bayern,final_position,through_pressed,16,-0.6382,0.0078

@@ -1,0 +1,12 @@
+metric,method,pressed,value_main,value_no_exclusion,n_main,n_no_exclusion
+completion,Over,False,0.457854,0.434006,1044,1288
+completion,Over,True,0.39034,0.404633,3561,4446
+completion,Through,False,0.978465,0.973752,5433,5829
+completion,Through,True,0.849285,0.851313,4545,5710
+mean_net_value,Over,False,0.001974,0.001495,1298,1570
+mean_net_value,Over,True,0.001598,0.001744,4199,5181
+mean_net_value,Through,False,0.000993,0.000971,5496,5904
+mean_net_value,Through,True,0.001541,0.001681,4852,6090
+through_share,All,False,0.808949,0.789938,6794,7474
+through_share,All,True,0.536073,0.540325,9051,11271
+through_share,All,All,0.653077,0.639851,15845,18745

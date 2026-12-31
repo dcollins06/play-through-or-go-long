@@ -1,0 +1,13 @@
+metric,method,pressed,value_main,value_no_exclusion,n_main,n_no_exclusion
+mean_xg,Over,False,0.007113,0.006785,1146,1389
+mean_xg,Over,True,0.006629,0.007832,3791,4694
+mean_xg,Through,False,0.012727,0.012455,4459,4755
+mean_xg,Through,True,0.010642,0.010812,4074,5214
+shot_rate,Over,False,0.060209,0.059755,1146,1389
+shot_rate,Over,True,0.048272,0.051129,3791,4694
+shot_rate,Through,False,0.09621,0.096109,4459,4755
+shot_rate,Through,True,0.076829,0.081703,4074,5214
+xg_per_shot_poss,Over,False,0.11814,0.113541,1146,1389
+xg_per_shot_poss,Over,True,0.13732,0.153176,3791,4694
+xg_per_shot_poss,Through,False,0.132284,0.129594,4459,4755
+xg_per_shot_poss,Through,True,0.138521,0.132331,4074,5214

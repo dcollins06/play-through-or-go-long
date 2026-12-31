@@ -1,3 +1,3 @@
 check,n_passes,n_teams,spearman_overall,spearman_pressed,spearman_unpressed
-tighter_zone,7892,18,0.938,0.847,0.775
-goalkeepers_included,18522,18,0.924,0.936,0.856
+tighter_zone,9679,18,0.891,0.88,0.853
+goalkeepers_included,22243,18,0.973,0.957,0.88

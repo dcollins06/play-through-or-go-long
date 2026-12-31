@@ -1,55 +1,55 @@
 team,n,through_overall,through_unpressed,through_pressed,sample
-1. FC Heidenheim 1846,397,0.6096,0.8389,0.4194,tighter_zone
-1. FC Köln,414,0.5918,0.8065,0.4633,tighter_zone
-1. FC Union Berlin,367,0.5858,0.7857,0.4171,tighter_zone
-1. FSV Mainz 05,373,0.5818,0.7399,0.445,tighter_zone
-Bayer 04 Leverkusen,413,0.7409,0.883,0.6405,tighter_zone
-Borussia Dortmund,584,0.6644,0.8325,0.5748,tighter_zone
-Borussia Mönchengladbach,546,0.6557,0.8465,0.5436,tighter_zone
-Eintracht Frankfurt,599,0.6043,0.8647,0.4668,tighter_zone
-FC Augsburg,340,0.6,0.8333,0.4286,tighter_zone
-FC Bayern München,540,0.7889,0.8988,0.689,tighter_zone
-RasenBallsport Leipzig,524,0.6603,0.8485,0.546,tighter_zone
-SC Freiburg,333,0.5976,0.7785,0.4343,tighter_zone
-SV Darmstadt 98,413,0.5835,0.7784,0.4388,tighter_zone
-SV Werder Bremen,515,0.6291,0.8218,0.5048,tighter_zone
-TSG 1899 Hoffenheim,413,0.6271,0.8354,0.49,tighter_zone
-VfB Stuttgart,510,0.6314,0.8817,0.4877,tighter_zone
-VfL Bochum,173,0.6012,0.8026,0.4433,tighter_zone
-VfL Wolfsburg,438,0.6119,0.8418,0.4559,tighter_zone
-1. FC Heidenheim 1846,906,0.5121,0.6218,0.369,goalkeepers_included
-1. FC Köln,980,0.4857,0.5635,0.4085,goalkeepers_included
-1. FC Union Berlin,954,0.4539,0.5055,0.3859,goalkeepers_included
-1. FSV Mainz 05,985,0.4,0.4655,0.3261,goalkeepers_included
-Bayer 04 Leverkusen,834,0.7038,0.7275,0.6796,goalkeepers_included
-Borussia Dortmund,1212,0.6155,0.6982,0.5309,goalkeepers_included
-Borussia Mönchengladbach,1092,0.5394,0.6238,0.46,goalkeepers_included
-Eintracht Frankfurt,1102,0.5454,0.6646,0.4492,goalkeepers_included
-FC Augsburg,880,0.4898,0.6339,0.3095,goalkeepers_included
-FC Bayern München,1063,0.6745,0.752,0.5639,goalkeepers_included
-RasenBallsport Leipzig,1010,0.6376,0.7819,0.4712,goalkeepers_included
-SC Freiburg,1003,0.4796,0.5693,0.3426,goalkeepers_included
-SV Darmstadt 98,1068,0.4157,0.4346,0.3873,goalkeepers_included
-SV Werder Bremen,1129,0.5049,0.6335,0.3977,goalkeepers_included
-TSG 1899 Hoffenheim,1005,0.4965,0.5649,0.422,goalkeepers_included
-VfB Stuttgart,1240,0.5839,0.7093,0.4768,goalkeepers_included
-VfL Bochum,1032,0.2888,0.3055,0.2576,goalkeepers_included
-VfL Wolfsburg,1027,0.5015,0.595,0.3902,goalkeepers_included
-1. FC Heidenheim 1846,672,0.625,0.791,0.4403,main
-1. FC Köln,646,0.6115,0.8145,0.4849,main
-1. FC Union Berlin,655,0.5954,0.7245,0.4699,main
-1. FSV Mainz 05,647,0.5641,0.7152,0.426,main
-Bayer 04 Leverkusen,689,0.8055,0.8994,0.7297,main
-Borussia Dortmund,931,0.7068,0.8582,0.5881,main
-Borussia Mönchengladbach,824,0.6699,0.8082,0.5599,main
-Eintracht Frankfurt,854,0.6639,0.8433,0.5388,main
-FC Augsburg,548,0.6296,0.8231,0.4317,main
-FC Bayern München,805,0.8112,0.8882,0.7059,main
-RasenBallsport Leipzig,784,0.6824,0.8676,0.5169,main
-SC Freiburg,630,0.6286,0.7946,0.4388,main
-SV Darmstadt 98,682,0.5762,0.7365,0.4387,main
-SV Werder Bremen,816,0.636,0.8343,0.4871,main
-TSG 1899 Hoffenheim,701,0.6391,0.7885,0.5193,main
-VfB Stuttgart,934,0.7077,0.8487,0.591,main
-VfL Bochum,321,0.6137,0.8054,0.4477,main
-VfL Wolfsburg,750,0.6587,0.8571,0.4715,main
+1. FC Heidenheim 1846,460,0.6065,0.8359,0.4377,tighter_zone
+1. FC Köln,514,0.5681,0.7569,0.4655,tighter_zone
+1. FC Union Berlin,503,0.5805,0.7624,0.4585,tighter_zone
+1. FSV Mainz 05,492,0.565,0.7317,0.446,tighter_zone
+Bayer 04 Leverkusen,519,0.7476,0.8706,0.6698,tighter_zone
+Borussia Dortmund,706,0.6615,0.8069,0.5899,tighter_zone
+Borussia Mönchengladbach,662,0.648,0.8246,0.5553,tighter_zone
+Eintracht Frankfurt,727,0.608,0.8584,0.4899,tighter_zone
+FC Augsburg,405,0.5827,0.8171,0.4232,tighter_zone
+FC Bayern München,631,0.7876,0.8929,0.7037,tighter_zone
+RasenBallsport Leipzig,613,0.677,0.8632,0.5786,tighter_zone
+SC Freiburg,460,0.5913,0.7732,0.4586,tighter_zone
+SV Darmstadt 98,511,0.5832,0.7744,0.4652,tighter_zone
+SV Werder Bremen,621,0.6248,0.8142,0.5165,tighter_zone
+TSG 1899 Hoffenheim,517,0.6132,0.7968,0.5091,tighter_zone
+VfB Stuttgart,597,0.6181,0.8443,0.4935,tighter_zone
+VfL Bochum,236,0.5593,0.7526,0.4245,tighter_zone
+VfL Wolfsburg,505,0.6238,0.8333,0.4952,tighter_zone
+1. FC Heidenheim 1846,1102,0.5064,0.6,0.4023,goalkeepers_included
+1. FC Köln,1189,0.4861,0.5504,0.4279,goalkeepers_included
+1. FC Union Berlin,1204,0.4568,0.4968,0.4126,goalkeepers_included
+1. FSV Mainz 05,1230,0.4008,0.4575,0.3447,goalkeepers_included
+Bayer 04 Leverkusen,1047,0.7068,0.7157,0.6985,goalkeepers_included
+Borussia Dortmund,1436,0.6184,0.6908,0.5511,goalkeepers_included
+Borussia Mönchengladbach,1321,0.5329,0.6139,0.4679,goalkeepers_included
+Eintracht Frankfurt,1330,0.5511,0.6552,0.4768,goalkeepers_included
+FC Augsburg,1027,0.4898,0.6188,0.345,goalkeepers_included
+FC Bayern München,1236,0.6764,0.7514,0.5758,goalkeepers_included
+RasenBallsport Leipzig,1180,0.6424,0.7678,0.5169,goalkeepers_included
+SC Freiburg,1213,0.4798,0.563,0.3755,goalkeepers_included
+SV Darmstadt 98,1274,0.427,0.4367,0.4144,goalkeepers_included
+SV Werder Bremen,1358,0.5096,0.6233,0.4217,goalkeepers_included
+TSG 1899 Hoffenheim,1204,0.49,0.5525,0.4259,goalkeepers_included
+VfB Stuttgart,1430,0.5783,0.6989,0.4831,goalkeepers_included
+VfL Bochum,1263,0.2953,0.2961,0.2941,goalkeepers_included
+VfL Wolfsburg,1199,0.5113,0.5859,0.4306,goalkeepers_included
+1. FC Heidenheim 1846,810,0.6222,0.7868,0.4767,main
+1. FC Köln,819,0.5958,0.7797,0.4924,main
+1. FC Union Berlin,848,0.5825,0.7139,0.4823,main
+1. FSV Mainz 05,829,0.5525,0.7087,0.4343,main
+Bayer 04 Leverkusen,868,0.8018,0.8911,0.7392,main
+Borussia Dortmund,1127,0.7019,0.8419,0.6024,main
+Borussia Mönchengladbach,1021,0.6464,0.7935,0.5509,main
+Eintracht Frankfurt,1051,0.6613,0.841,0.5552,main
+FC Augsburg,671,0.617,0.8025,0.4538,main
+FC Bayern München,938,0.807,0.8863,0.7088,main
+RasenBallsport Leipzig,930,0.6935,0.8663,0.5608,main
+SC Freiburg,811,0.6067,0.7734,0.4567,main
+SV Darmstadt 98,841,0.5803,0.7486,0.4603,main
+SV Werder Bremen,997,0.6289,0.8186,0.5033,main
+TSG 1899 Hoffenheim,855,0.6164,0.7555,0.5132,main
+VfB Stuttgart,1086,0.6971,0.8387,0.591,main
+VfL Bochum,454,0.5903,0.779,0.4652,main
+VfL Wolfsburg,889,0.6603,0.8521,0.5041,main

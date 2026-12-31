@@ -1,0 +1,8 @@
+step_order,step,n_remaining,n_removed
+0,All passes,291267,
+1,"Starts in defensive third, ends beyond it",29083,262184
+2,Set pieces removed,28424,659
+3,Headers removed,26373,2051
+4,Goalkeepers removed,19692,6681
+5,Contested moments removed (passer's team not in possession),18745,947
+6,First pass after a ball win removed (main sample),15845,2900

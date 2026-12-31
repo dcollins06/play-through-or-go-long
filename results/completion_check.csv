@@ -1,5 +1,5 @@
 method,pressed,n,completion,expected_completion,completion_minus_expected
-Over,False,862,0.4536,0.505,-0.0514
-Over,True,2743,0.3832,0.3442,0.039
-Through,False,4895,0.9837,0.9406,0.0431
-Through,True,3391,0.8699,0.8312,0.0388
+Over,False,1044,0.4579,0.5037,-0.0458
+Over,True,3561,0.3903,0.3525,0.0379
+Through,False,5433,0.9785,0.9366,0.0419
+Through,True,4545,0.8493,0.8211,0.0282

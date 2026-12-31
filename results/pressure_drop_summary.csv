@@ -1,0 +1,9 @@
+basis,metric,value,team
+league_pooled,through_unpressed,0.8089,
+league_pooled,through_pressed,0.5361,
+league_pooled,drop_pts,27.2876,
+league_pooled,drop_relative_pct,33.7321,
+clubs_equal_weight,mean_drop_pts,27.3723,
+clubs_equal_weight,median_drop_pts,28.655,
+clubs_equal_weight,min_drop_pts,15.1846,Bayer 04 Leverkusen
+clubs_equal_weight,max_drop_pts,34.8766,FC Augsburg
