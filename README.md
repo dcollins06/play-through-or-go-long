@@ -8,6 +8,8 @@ When Bundesliga teams are pressed in their own defensive third, which ones keep 
 
 ![Team through share unpressured vs pressed](figures/team_pressure.png)
 
+![Pass value, shot rate and xG per possession, by method and pressure](figures/value_outcomes.png)
+
 ## Key findings
 
 - Every Bundesliga club becomes less likely to play through when pressed. The largest change comes at the first sign of pressure, from 81% when there is no pressure to 61% at the lowest pressure level, followed by a more gradual decline.
