@@ -480,9 +480,9 @@ def load_main_sample(con):
     return passes
 
 
-# Through share per club, unpressured vs pressed.
+# Through share per club, not under pressure vs under pressure.
 #   passes: DataFrame with columns team, pressed, through
-# Returns: DataFrame indexed by club with n, shares, 95% intervals and drop_pts (unpressured minus pressed, points).
+# Returns: DataFrame indexed by club with n, shares, 95% intervals and drop_pts (not under pressure minus under pressure, points).
 def team_table(passes):
     g = passes.groupby(["team", "pressed"])["through"].agg(["size", "mean"]).unstack("pressed")
     t = pd.DataFrame({
@@ -521,7 +521,7 @@ def through_by_pressure_level(passes):
     return out
 
 
-# Drop in Through share from unpressured to pressed: league (pooled over all passes) and
+# Drop in Through share from not under pressure to under pressure: league (pooled over all passes) and
 # across clubs (each club weighted equally).
 #   passes: main sample
 #   teams: club table from team_table
@@ -606,7 +606,7 @@ def fig_pressure_levels(levels):
     plt.close(fig)
 
 
-# Figure 2: each club's Through share, unpressured vs pressed, against the no-change line.
+# Figure 2: each club's Through share, not under pressure vs under pressure, against the no-change line.
 #   teams: club table
 #   note: footnote from team_pressure_note
 # Returns: nothing (writes figures/team_pressure.png).
@@ -615,7 +615,7 @@ def fig_team_pressure(teams, note):
             "Figure 2's title says every club plays through less when pressed, but one does not.",
             "Rewrite the Figure 2 title.")
     fig, ax = plt.subplots(figsize=(6.0, 6.6))
-    rect = titles(fig, f"All {len(teams)} clubs play through less often when pressed",
+    rect = titles(fig, f"All {len(teams)} clubs play through less often under pressure",
                   "Dashed line marks no change between contexts",
                   f"{note}\n{DATA_CREDIT}")
     span, xlo, ylo = 0.40, 0.60, 0.38  # equal x and y ranges, so the no-change line runs at 45 degrees
@@ -631,8 +631,8 @@ def fig_team_pressure(teams, note):
     style(ax)
     percent_axis(ax, "x")
     percent_axis(ax, "y")
-    ax.set_xlabel("Through share, unpressured (pressure = 0)")
-    ax.set_ylabel("Through share, pressed (pressure > 0)")
+    ax.set_xlabel("Share played through, not under pressure")
+    ax.set_ylabel("Share played through, under pressure")
     fig.tight_layout(rect=rect)
     fig.savefig(FIG_DIR / "team_pressure.png", dpi=DPI)
     plt.close(fig)
@@ -811,7 +811,7 @@ def outcomes(first_attempts):
     return out.drop(columns="sd_xg")
 
 
-# Check that Through's interval lies entirely above Over's, unpressured and pressed.
+# Check that Through's interval lies entirely above Over's, not under pressure and under pressure.
 #   out: from outcomes
 #   low, high: interval column names
 # Returns: True or False.
@@ -1070,7 +1070,7 @@ def club_names(con):
     return dict(con.execute("SELECT DISTINCT squad_id, squad_name FROM prog").fetchall())
 
 
-# Goalkeeper Through share league-wide (all, unpressured, pressed) and per club.
+# Goalkeeper Through share league-wide (all, not under pressure, under pressure) and per club.
 #   con: open DuckDB connection
 #   names: from club_names
 # Returns: (league DataFrame, per-club DataFrame).

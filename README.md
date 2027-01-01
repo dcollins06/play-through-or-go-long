@@ -6,7 +6,7 @@ Analysis of 2023/24 Bundesliga event data from IMPECT Open Data. Independent pro
 
 When Bundesliga teams are pressed in their own defensive third, which ones keep playing through the press rather than going long, and are the possessions that follow those decisions associated with better outcomes?
 
-![Team through share unpressured vs pressed](figures/team_pressure.png)
+![Team through share under pressure vs not under pressure](figures/team_pressure.png)
 
 ![Pass value, shot rate and xG per possession, by method and pressure](figures/value_outcomes.png)
 
